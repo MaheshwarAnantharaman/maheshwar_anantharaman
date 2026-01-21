@@ -9,16 +9,22 @@ variable "instance_type" {
 }
 
 variable "key_name" {
-  description = "EC2 key pair name"
+  description = "Key pair name"
   type        = string
 }
 
 variable "subnet_id" {
-  description = "Subnet ID for the EC2 instance"
+  description = "Subnet ID"
   type        = string
 }
 
 variable "instance_name" {
   description = "Name tag for the EC2 instance"
   type        = string
+}
+
+variable "security_group_ids" {
+  description = "List of security group IDs"
+  type        = list(string)
+  default     = []
 }
